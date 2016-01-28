@@ -1,4 +1,4 @@
-# Welcome to the GPA.js wiki!
+#Welcome to the GPA.js wiki!
 
 ###General Purpose Assistant
  
