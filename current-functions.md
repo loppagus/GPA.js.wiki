@@ -1,13 +1,19 @@
 
 
-### list of current functions 
+# list of current functions 
+
+functions are listed by their general topics
+* temperature
+* distance
+* weight
 
 ***
 
-temperature functions
+##temperature functions
 
 
-###convert celsius to fahrenheit
+###convert celsius to fahrenheit 
+
 (c)elsius (t)o (f)ahrenheit
 
     function ctf(temp) {
@@ -15,5 +21,5 @@ temperature functions
      return out;
      } 
 
-convert fahrenheit to celsius
+
 
