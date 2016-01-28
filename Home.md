@@ -6,5 +6,8 @@ this libary is intended to expand on the general functionality of the p5.js libr
 functions that will help in general computing of data.
 
 
+a list of all functions can be found: [current functions](https://github.com/loppagus/GPA.js/wiki/current-functions)
+
+
 
 
